@@ -1,0 +1,17 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1783353835
+Ball.tscn::PackedScene::8064037037699315273::1783352279::0::1::::<><><>0<>0<><>::uid://dv6rx85s1gy3i::::res://assets/ballBlue_10.png
+export_presets.cfg::TextFile::-1::1783353835::0::1::::<><><>0<>0<><>::
+Game21.apple-touch-icon.png::CompressedTexture2D::3480812359046254516::1783353835::1783353879::1::::<><><>0<>0<>a48e104d8a1d75020a67c2f7508c4424<>res://.godot/imported/Game21.apple-touch-icon.png-0c408b4824e2039a081f22cd40588a8d.ctex::
+Game21.icon.png::CompressedTexture2D::656713783171105638::1783353835::1783353879::1::::<><><>0<>0<>20431d6bd2a0e1f72645b66ae542f323<>res://.godot/imported/Game21.icon.png-e8a05143e2a9e48d2db104ce1afa2fdf.ctex::
+Game21.png::CompressedTexture2D::1906713361865168320::1783353835::1783353879::1::::<><><>0<>0<>855a5eca9175cee85be4606cc46fb02c<>res://.godot/imported/Game21.png-e6ff2e744295e085c9b17c4111764b08.ctex::
+icon.svg::CompressedTexture2D::7951457360396824501::1783351360::1783351553::1::::<><><>0<>0<>89ab6497392c9f9c98d525f651af4900<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+Main.gd::GDScript::3253081640721857007::1783351360::0::1::::<>Node<><>0<>0<><>::
+Main.tscn::PackedScene::2580185021150866616::1783353777::0::1::::<><><>0<>0<><>::uid://bml21q6iedb32::::res://Main.gd<>uid://dm5jrnxmxnuof::::res://Ball.tscn<>uid://c2d4tqx4byjl1::::res://wall.tscn
+README.md::TextFile::-1::1783351360::0::1::::<><><>0<>0<><>::
+Screenshot 2026-07-06 225303.png::CompressedTexture2D::310634062132601891::1783353216::1783353216::1::::<><><>0<>0<>83d155d8d8d2ef5c7b4c4af4b6b1ee28<>res://.godot/imported/Screenshot 2026-07-06 225303.png-6d0017fbd82ec3d200b84344db4defe5.ctex::
+wall.tscn::PackedScene::6675928878973697892::1783353700::0::1::::<><><>0<>0<><>::uid://eoqdk327c43h::::res://Screenshot 2026-07-06 225303.png
+::res://assets/::1783351553
+ballBlue_10.png::CompressedTexture2D::8698298520458212912::1783351360::1783351553::1::::<><><>0<>0<>0c763170a79ad99eedbeeb4d88792545<>res://.godot/imported/ballBlue_10.png-a6ac20f1eeff46860499a0f8c7bba4ff.ctex::
+Bouncy Platform Long.png::CompressedTexture2D::7895792475247486234::1783351360::1783351553::1::::<><><>0<>0<>31118e1e1499f35295f49355ab77bcfe<>res://.godot/imported/Bouncy Platform Long.png-9b2628c180785c5ec622adb5c4ee7b17.ctex::
+Bouncy Platform Medium.png::CompressedTexture2D::3192301516354317244::1783351360::1783351553::1::::<><><>0<>0<>f1225ecbb5f27ac74a634ecf21c01a09<>res://.godot/imported/Bouncy Platform Medium.png-7896338a5f44da1e83084c154a3c4a9e.ctex::

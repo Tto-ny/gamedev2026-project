@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bc04jgq832nvc"]
+
+[ext_resource type="Script" uid="uid://bml21q6iedb32" path="res://Main.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dm5jrnxmxnuof" path="res://Ball.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://c2d4tqx4byjl1" path="res://wall.tscn" id="3_r0du0"]
+
+[node name="Main" type="Node" unique_id=587116337]
+script = ExtResource("1")
+Ball = ExtResource("2")
+
+[node name="WallContainer" type="Node" parent="." unique_id=2127251432]
+
+[node name="wall" parent="WallContainer" unique_id=217747553 instance=ExtResource("3_r0du0")]
+position = Vector2(191, 448)
+rotation = 0.23212878
+
+[node name="wall2" parent="WallContainer" unique_id=488962278 instance=ExtResource("3_r0du0")]
+position = Vector2(528, 380)
+
+[node name="wall3" parent="WallContainer" unique_id=23859626 instance=ExtResource("3_r0du0")]
+position = Vector2(1020, 260)
+rotation = -0.4660029
+
+[node name="wall4" parent="WallContainer" unique_id=1224460898 instance=ExtResource("3_r0du0")]
+position = Vector2(806, 497)
+rotation = -0.23212878
+
+[node name="Ball" parent="." unique_id=1501768752 instance=ExtResource("2")]
+position = Vector2(607, 11)
+
+[node name="Ball2" parent="." unique_id=1573367885 instance=ExtResource("2")]
+position = Vector2(935, 72)
+
+[node name="Ball3" parent="." unique_id=2088964075 instance=ExtResource("2")]
+position = Vector2(344, 47)
+
+[node name="Ball4" parent="." unique_id=365227829 instance=ExtResource("2")]
+position = Vector2(535, 239)
+
+[node name="Ball5" parent="." unique_id=793877250 instance=ExtResource("2")]
+position = Vector2(1002, -27)
+
+[node name="Ball6" parent="." unique_id=788719893 instance=ExtResource("2")]
+position = Vector2(217, 76)
+
+[node name="Ball7" parent="." unique_id=481997088 instance=ExtResource("2")]
+position = Vector2(455, -29)
+
+[node name="Ball8" parent="." unique_id=519105614 instance=ExtResource("2")]
+position = Vector2(822, 96)

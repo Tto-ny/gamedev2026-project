@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c2d4tqx4byjl1"]
+
+[ext_resource type="Texture2D" uid="uid://eoqdk327c43h" path="res://Screenshot 2026-07-06 225303.png" id="1_xxgf6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q0keg"]
+size = Vector2(296.5, 73)
+
+[node name="wall" type="StaticBody2D" unique_id=217747553]
+
+[node name="Screenshot20260706225303" type="Sprite2D" parent="." unique_id=844443820]
+position = Vector2(1, 1)
+scale = Vector2(0.16438358, 0.16438356)
+texture = ExtResource("1_xxgf6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=199885753]
+position = Vector2(0.75, 0.5)
+shape = SubResource("RectangleShape2D_q0keg")
